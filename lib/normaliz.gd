@@ -1,5 +1,4 @@
 #! @Chapter Functions
-#! @Section YOU FORGOT TO SET A SECTION
 
 NormalizObjectFamily := NewFamily( "NormalizObjectFamily" );
 

@@ -18,7 +18,6 @@
 
 /*
 #! @Chapter Functions
-#! @Section YOU FORGOT TO SET A SECTION
 */
 
 #include "gap_all.h" // GAP headers
