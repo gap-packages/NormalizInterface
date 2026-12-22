@@ -76,7 +76,7 @@ DeclareGlobalFunction( "NmzCompute" );
 #! <Item><C>DefaultMode</C> try to compute what is possible and do not throw an exception when something cannot be computed.</Item>
 #! <Item><C>DualMode</C>activates the dual algorithm for the computation of the Hilbert basis and degree
 #! 1 elements. Includes <C>HilbertBasis</C>, unless <C>Deg1Elements</C> is set. Often a good choice if you start from constraints.</Item>
-#! <Item><C>KeepOrder</C> forbids to reorder the generators. Blocks <C>BottomDecomposition</C>.</Item>
+#! <Item><C>KeepOrder</C> forbids reordering the generators. Blocks <C>BottomDecomposition</C>.</Item>
 #! </List>
 #!
 #! All the properties above can be given to <Ref Func="NmzCompute"/>. There you can
@@ -117,7 +117,7 @@ DeclareGlobalFunction( "NmzBasisChange" );
 #! @Returns NmzCone
 #! @Description
 #! Creates a NmzCone. The <A>list</A> argument should contain an even number of
-#! elements, alternating between a string and a integer matrix. The string has to
+#! elements, alternating between a string and an integer matrix. The string has to
 #! correspond to a Normaliz input type string and the following matrix will be
 #! interpreted as input of that type.
 #!

@@ -5,7 +5,7 @@
 
 ## Package description
 
-Normaliz is a software for computations with rational cones and affine
+Normaliz is software for computations with rational cones and affine
 monoids. It pursues two main computational goals: finding the Hilbert
 basis, a minimal generating system of the monoid of lattice points of a
 cone; and counting elements degree-wise in a generating function, the
@@ -17,7 +17,7 @@ congruences.
 
 This package allows creating libnormaliz cone objects from within GAP,
 and gives access to it in the GAP environment. In this way GAP can be
-used as interactive interface to libnormaliz.
+used as an interactive interface to libnormaliz.
 
 For more information on Normaliz visit
 <https://www.normaliz.uni-osnabrueck.de/>
