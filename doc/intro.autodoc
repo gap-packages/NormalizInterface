@@ -1,8 +1,8 @@
 @Chapter Introduction
 
-@Section What is the purpose of the this package?
+@Section What is the purpose of this package?
 
-Normaliz <Cite Key="normaliz" /> is a software for computations with rational cones and affine
+Normaliz <Cite Key="normaliz" /> is software for computations with rational cones and affine
 monoids. It pursues two main computational goals: finding the Hilbert
 basis, a minimal generating system of the monoid of lattice points of a
 cone; and counting elements degree-wise in a generating function, the
@@ -13,7 +13,7 @@ diophantine system of inhomogeneous equations, inequalities and
 congruences.  <P/>
 
 This package encapsulates a libnormaliz cone and gives access to it in the
-&GAP; environment. In this way &GAP; can be used as interactive interface to
+&GAP; environment. In this way &GAP; can be used as an interactive interface to
 libnormaliz.  <P/>
 
 @Chapter Functions
@@ -51,7 +51,7 @@ Suppose that you have a 3 by 3 <Q>square</Q> of nonnegative integers such that
 the 3 numbers in all rows, all columns, and both diagonals sum to the same
 constant <M>M</M>. Sometimes such squares are called magic and <M>M</M> is the
 magic constant. This leads to a linear system of equations. The magic constant
-is a natural choice for the grading. Additionally we force here the 4 corner
+is a natural choice for the grading. Additionally we force here the 4 corners
 to have even value by adding congruences.
 
 @InsertChunk Demo_example_3x3magiceven
@@ -67,7 +67,7 @@ Additionally we say that <M>x, y, z</M> should be non-negative by giving the
 sign vector and use the total degree.
 @InsertChunk example_dual
 
-As result we get the Hilbert basis of the cone of the solutions to the
+As a result we get the Hilbert basis of the cone of the solutions to the
 homogeneous system and the module generators which are the base
 solutions to the inhomogeneous system.
 

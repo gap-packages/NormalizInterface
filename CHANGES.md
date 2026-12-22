@@ -77,7 +77,7 @@ This file describes changes in the NormalizInterface package.
 ## 1.1.0 (2019-08-23)
 
 - Add support for rational inputs, e.g. polytopes with rational coordinates
-- Update build system for improve compatibility with GAP >= 4.9
+- Update build system for improved compatibility with GAP >= 4.9
 - Completely rewrote build-normaliz.sh (now downloads a tarball using
   curl or wget, instead of cloning a git repository)
 - Fix a potential crash when freeing proxy cone objects
